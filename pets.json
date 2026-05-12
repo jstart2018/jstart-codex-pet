@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "name": "codex-pet",
+  "description": "A collection of custom Codex pets.",
+  "pets": [
+    {
+      "id": "feixue--jstart",
+      "petId": "feixue",
+      "name": "绯雪",
+      "author": "jstart",
+      "path": "pets/feixue",
+      "submission": "pets/feixue/submission.json",
+      "pet": "pets/feixue/pet.json",
+      "spritesheet": "pets/feixue/spritesheet.webp",
+      "preview": "pets/feixue/preview/contact-sheet.png",
+      "tags": ["fan-made", "wuthering-waves", "pixel-art", "chibi"]
+    }
+  ]
+}

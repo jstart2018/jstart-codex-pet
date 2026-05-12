@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "feixue--jstart",
+  "petId": "feixue",
+  "name": "绯雪",
+  "author": {
+    "name": "jstart"
+  },
+  "description": "基于《鸣潮》角色绯雪制作的非官方 Codex 宠物。",
+  "tags": ["fan-made", "wuthering-waves", "pixel-art", "chibi"],
+  "license": "CC BY-NC 4.0",
+  "source": {
+    "type": "fan-made",
+    "character": "绯雪",
+    "origin": "鸣潮",
+    "official": false
+  },
+  "files": {
+    "pet": "pet.json",
+    "spritesheet": "spritesheet.webp",
+    "preview": "preview/contact-sheet.png"
+  },
+  "notes": "This is unofficial non-commercial fan work and is not endorsed by the original rights holders."
+}
